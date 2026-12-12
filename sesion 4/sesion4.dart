@@ -49,3 +49,15 @@ void main() {
   double radius = 5.0;
   print('The area of the circle is ${calculateArea(radius)}');
 }  */
+
+/*
+this is a function that adds num to list and list to list
+
+void main() {
+  var evenList = [1, 2, 3.2, 4, 5, 6, 7, 8, 9, 10];
+  evenList.insert(1, 55);
+  evenList.insertAll(0, [55.9384, 55.9384, 55.9384]);
+
+  print(evenList);
+}
+*/
