@@ -8,7 +8,8 @@ void main() {
  print my name using a function
  */
 
-/* print even numbers with a function
+/*
+print even numbers with a function
 
 
 void checkEven(List<int> numbers) {
@@ -26,7 +27,8 @@ void main() {
 }
 */
 
-/* print greatings with a name using a function 
+/*
+print greatings with a name using a function 
 
 String great(String name) {
   return 'Hello $name';
