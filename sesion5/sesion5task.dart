@@ -84,3 +84,20 @@ void main() {
   }
 }
 */
+
+/*
+codeforce's second problem solving task
+
+import 'dart:io';
+
+void main() {
+  int times;
+  times = int.parse(stdin.readLineSync()!);
+  for (int i = 0; i < times; i++) {
+    String text = stdin.readLineSync()!;
+    if (text.length > 10) {
+      print("${text[0]}${text[text.length - 1]}");
+    }
+  }
+}
+*/
