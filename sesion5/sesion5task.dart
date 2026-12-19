@@ -69,3 +69,18 @@ void main() {
   );
 }
 */
+/*
+codeforce's first problem solving task
+
+import 'dart:io';
+
+void main() {
+  int w;
+  w = int.parse(stdin.readLineSync()!);
+  if (w % 2 == 0 && w > 2) {
+    print("yes");
+  } else {
+    print("no");
+  }
+}
+*/
